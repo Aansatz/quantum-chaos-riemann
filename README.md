@@ -28,6 +28,10 @@ Implemented using `Wolfram/QuantumFramework`:
 * **Shor's Algorithm & QFT:** Factored $N = 15$ by extracting the hidden modular period ($r = 4$) using the Inverse Quantum Fourier Transform.
 * **Hilbert–Pólya Quantum Prime Spectroscopy:** Modeled a 6-qubit Hamiltonian with the first 64 non-trivial Riemann zeta zeros ($\gamma_n$) as energy eigenvalues, producing Loschmidt echo resonances directly at prime numbers when evolved at logarithmic time $t = \ln x$.
 
+![Hilbert-Polya Quantum Prime Spectroscopy](figures/hilbert_polya_primes.png)
+
+![Quantum Zeno Effect and Shor QFT Spectrum](figures/quantum_zeno_shor.png)
+
 ---
 
 ### 2. High-$N$ Montgomery–Odlyzko Law & Finite-Height Deviations (`scripts/riemann_gue_1M.py`)
