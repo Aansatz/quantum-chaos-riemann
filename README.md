@@ -37,12 +37,14 @@ Analyzed the first **$N = 1,000,000$** non-trivial Riemann zeta zeros:
 
 ![Montgomery-Odlyzko Law N=10^6](figures/riemann_gue_1M.png)
 
+![Empirical Best-Fit Effective-Beta Models](figures/riemann_effective_beta.png)
+
 ---
 
 ### 3. Vertical Zero Positions & Quantum Fluctuations (`scripts/riemann_vertical_1M.py`)
 Inverted the smooth Riemann–von Mangoldt counting function via the **Lambert $W_0$ function** (França–LeClair approximation):
 
-$$\tilde{\gamma}_n = \frac{2\pi\left(n - \frac{11}{8}\right)}{W_0\!\left(\frac{n - 11/8}{e}\right)}$$
+$$\tilde{\gamma}_n = \frac{2\pi\left(n - \frac{11}{8}\right)}{W_0\left(\frac{n - 11/8}{e}\right)}$$
 
 Separating the deterministic smooth ladder from the vertical residual $\delta\gamma_n = \gamma_n - \tilde{\gamma}_n$ reveals the chaotic fluctuation term $S(\gamma_n)$, which closely follows a Gaussian distribution ($\sigma \approx 0.328$) consistent with Selberg's Central Limit Theorem.
 
