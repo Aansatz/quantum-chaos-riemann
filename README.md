@@ -124,4 +124,4 @@ python3 scripts/riemann_vertical_1M.py
 
 ## Attribution & License
 * Riemann zeta zero tables are sourced from Andrew Odlyzko's [*Tables of Zeros of the Riemann Zeta Function*](https://www-users.cse.umn.edu/~odlyzko/zeta_tables/index.html).
-* Released under the [MIT License](LICENSE).
+* Authored by **Mehmet Cem ATEŞ** and released under the [MIT License](LICENSE).
